@@ -118,4 +118,6 @@ public IQueryable<TEntity> GetSoftDeletedEntries<TEntity>()
     where TEntity : class, TInterface
 ```
 
-Note the `bool callSaveChanges = true` parameter on the methods that take in an entity class. This is there in case you want to do lots of changes together and want to call `SaveChanges` yourself so they are all saved at the same time.
+Notes:
+- The Cascade Soft Delete has an extra method called `CheckCascadeSoftDelete`, which the Single Soft Delete hasn't got. The idea you might want to see what you are going to delete. It returns a message such as "Are you sure you want to hard delete this entity and its 12 dependents".
+- The `bool callSaveChanges = true` parameter on the methods that take in an entity class. This is there in case you want to do lots of changes together and want to call `SaveChanges` yourself so they are all saved at the same time.
