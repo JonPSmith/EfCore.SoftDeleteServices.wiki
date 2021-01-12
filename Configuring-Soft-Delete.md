@@ -1,8 +1,12 @@
-The [General Overview - configurations](https://github.com/JonPSmith/EfCore.SoftDeleteServices/wiki/General-Overview#2-Create-the-Soft-Delete-configuration) gave you an overview of how to create a configuration. This focuses on setting the properties in the configuration and provides examples of the Single Soft Delete and the Cascade Soft Delete configurations.
+The [General Overview - configurations](https://github.com/JonPSmith/EfCore.SoftDeleteServices/wiki/General-Overview#2-Create-the-Soft-Delete-configuration) gave you an overview of how to create a configuration. This focuses on setting the properties in the configuration and provides examples of the Single Soft Delete and the Cascade Soft Delete configurations. The parts are 
+
+1. [Normal use](#1-Normal-use)
+2. [Using shadow properties for the soft delete value](#2-Using-shadow-properties-for-the-soft-delete-value)
+3. [Other configuration properties](#3-Other-configuration-properties)
 
 *NOTE: Another page, [Multiple Query filters](https://github.com/JonPSmith/EfCore.SoftDeleteServices/wiki/Multiple-Query-filters), deal with handling Query Filters with multiple filter parts.*
 
-## Normal use
+## 1. Normal use
 
 You have seen this in [General Overview - configurations](https://github.com/JonPSmith/EfCore.SoftDeleteServices/wiki/General-Overview#2-Create-the-Soft-Delete-configuration), but lets talk about the `GetSoftDeleteValue` and `SetSoftDeleteValue` (see code below).
 
@@ -43,7 +47,7 @@ public class ConfigCascadeDeleteWithUserId : CascadeSoftDeleteConfiguration<ICas
 Note that the the `SoftDeleteLevel` is a `byte`, not a `bool`
 
 
-## Using shadow properties for the soft delete value
+## 2. Using shadow properties for the soft delete value
 
 The configuration seen above doesn't work with a shadow property, because you need a different expression for a query and the code accessing the value. To make this work you need to use the optional `QuerySoftDeleteValue` property in the configuration class.
 
@@ -64,7 +68,7 @@ public class ConfigSoftDeleteShadowDel : SingleSoftDeleteConfiguration<IShadowSo
 
 You can see a cascade version of this [here](https://github.com/JonPSmith/EfCore.SoftDeleteServices/blob/master/Test/ExampleConfigs/ConfigCascadeDeleteShadowDel.cs).
 
-## Other configuration properties
+## 3. Other configuration properties
 
 ### NotFoundIsNotAnError
 
