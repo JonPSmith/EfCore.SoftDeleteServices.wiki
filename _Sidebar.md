@@ -9,7 +9,7 @@
 * [[Limitations]]
 * [[Deep tech parts]]
 
-#### Soft Delete specific
+#### Soft Delete type specific
 * [[Single Soft Delete]]
 * [[Cascade Soft Delete]]
 
