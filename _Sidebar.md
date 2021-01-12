@@ -9,11 +9,7 @@
 * [[Limitations]]
 * [[Deep tech parts]]
 
-#### Single Soft Delete
-* [Your DbContext](#)
-* [Methods](#)
-
-#### Cascade Soft Delete
-* [Your DbContext](#)
-* [Methods](#)
+#### Soft Delete specific
+* [[Single Soft Delete]]
+* [[Cascade Soft Delete]]
 
