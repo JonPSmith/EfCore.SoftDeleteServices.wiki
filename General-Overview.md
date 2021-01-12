@@ -1,11 +1,11 @@
 The two types of soft delete, single soft delete and cascade soft delete, have the same approach - its just that each one uses different types, configuration classes and differently names methods. This overview will walk you though the setting up of a single soft delete, with notes/links to more detailed pages for each setups. The steps are:
 
-1. [Your DbContext](#1.-Your-DbContext)
+1. [Your DbContext](#1-Your-DbContext)
    * Setup you entity classes.
    * Setup your Query filter.
-2. [Create the Soft Delete configuration](#2.-Create-the-Soft-Delete-configuration)
+2. [Create the Soft Delete configuration](#2-Create-the-Soft-Delete-configuration)
 3. [Registering the Soft Delete Services](#3-Registering-the-Soft-Delete-Services)
-4. [Using the soft delete methods](#4.-Using-the-soft-delete-methods)
+4. [Using the soft delete methods](#4-Using-the-soft-delete-methods)
 
 ## 1. Your DbContext
 
