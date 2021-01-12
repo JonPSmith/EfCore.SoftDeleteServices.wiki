@@ -2,7 +2,7 @@ Welcome to the EfCore.SoftDeleteServices wiki!
 
 This library provides soft delete services in tow forms: normal (single) soft delete which deletes a single *entity class* (that is, a class that EF Core maps to a database), and cascade soft delete which mimics the dependent cascade delete that a SQL database implements. 
 
-*NOTE: click the pages shown in the sidebar for more detailed information.*
+**NOTE: click the pages shown in the sidebar for more detailed information ->**
 
 The main features are: 
 
