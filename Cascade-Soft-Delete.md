@@ -1,6 +1,6 @@
 Cascade Soft Delete mimics the SQL database cascade delete of dependent entities. I have written quite a bit about how this works - see [this section of the first article](https://www.thereformedprogrammer.net/ef-core-in-depth-soft-deleting-data-with-global-query-filters/#building-solution-3-cascade-softdeleteservice) and where it is useful in [this second of the SoftDeleteServices article](!). I recommend you read these to see how and why it is useful.
 
-The Cascade Soft Delete methods have seven methods, as shown below with there comments. As you can see the methods that do something return a `IStatusGeneric<int>`, which can return
+The Cascade Soft Delete methods have nine methods, as shown below with there comments. As you can see the methods that do something return a `IStatusGeneric<int>`, which can return
 
 - Success: 
   - The `status.IsValid` is `true`
