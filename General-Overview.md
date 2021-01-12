@@ -115,7 +115,7 @@ Each soft delete type has:
 
 That gives you seven methods (the "find all the Soft Deleted" doesn't take anything in). Then, on top of that you have a sync and async version of the Soft Delete service you are using.
 
-*NOTE: See the **Methods** page for whichever type of Soft Delete service you need.*
+*NOTE: See the **Soft Delete type specific** pages for whichever type of Soft Delete service you need.*
 
 
 
