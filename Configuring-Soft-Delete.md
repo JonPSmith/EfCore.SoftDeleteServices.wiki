@@ -1,4 +1,6 @@
-The [General Overview - configurations](https://github.com/JonPSmith/EfCore.SoftDeleteServices/wiki/General-Overview#2-Create-the-Soft-Delete-configuration) gave you an overview of how to create a configuration, and the [Multiple Query filters](https://github.com/JonPSmith/EfCore.SoftDeleteServices/wiki/Multiple-Query-filters) told you how to handle Query Filters with multiple filter parts. This just focuses on setting the properties that read/write the soft deleted part of your entity.
+The [General Overview - configurations](https://github.com/JonPSmith/EfCore.SoftDeleteServices/wiki/General-Overview#2-Create-the-Soft-Delete-configuration) gave you an overview of how to create a configuration. This focuses on setting the properties in the configuration and provides examples of the Single Soft Delete and the Cascade Soft Delete configurations.
+
+*NOTE: Another page, [Multiple Query filters](https://github.com/JonPSmith/EfCore.SoftDeleteServices/wiki/Multiple-Query-filters), deal with handling Query Filters with multiple filter parts.*
 
 ## Normal use
 
@@ -64,5 +66,19 @@ public class ConfigSoftDeleteShadowDel : SingleSoftDeleteConfiguration<IShadowSo
 
 ### NotFoundIsNotAnError
 
-By default, if the ...ViaKeys doesn't find 
+By default, if the ...ViaKeys doesn't find an entity with that key it returns an error in the `Status`. If you are using a Web API you should this property to `true`. This means you won't get an error and the returned value would by 0.
+
+### A series of properties to alter the retuned message.
+
+There are three properties that are used when returning a status message - they are:
+
+```c#
+public string TextSoftDeletedPastTense { get; set; } = "soft deleted";
+
+public string TextHardDeletedPastTense { get; set; } = "hard deleted";
+
+public string TextResetSoftDelete { get; set; } = "reset the soft delete";
+``` 
+
+These are here because you might want to use different terms for your users. For example one of my clients used the term "delete" for a soft delete and "destroy" for a hard delete. That makes sense if you want your users to think they have deleted something, but actually you as an admin person can get it back.
 
