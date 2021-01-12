@@ -4,8 +4,8 @@
 #### Common Parts
 * [[General Overview]]
 * [[Registering the services]]
-* [[Multiple Query filters]]
 * [[Configuring Soft Delete]]
+* [[Multiple Query filters]]
 * [[Limitations]]
 * [[Deep tech parts]]
 
