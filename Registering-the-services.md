@@ -33,7 +33,7 @@ This will scan the assembly which has the ConfigSoftDeleted class in and registe
 A few features here:
 - You can provide multiple assemblies to scan.
 - If you don’t provide any assemblies, then it scans the assembly that called it
-- The method outputs a series of logs (see var softLogs in the code) when it finds/registers services. This can be useful for debugging if your soft delete methods don’t work. The listing below shows the output for my use of this library in my Book App.
+- The method outputs a series of logs (see var softLogs in the code) when it finds/registers services. This can be useful for debugging if your soft delete methods don’t work. The listing below shows the output for my use of this library in my `BookApp.UI` ASP.NET Core project, where the `ConfigSoftDelete` class was in the ASP.NET Core project (hence the first line, that says no assemblies were provided)
 
 ```text
 No assemblies provided so only scanning the calling assembly 'BookApp.UI'
