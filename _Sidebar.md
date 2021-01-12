@@ -1,5 +1,5 @@
 #### Articles
-* [Intro to Soft Delete services](bad)
+* [Intro to Soft Delete services](https://badurl.com)
 * [Soft Delete Article](https://www.thereformedprogrammer.net/ef-core-in-depth-soft-deleting-data-with-global-query-filters/)
 
 #### Common Parts
