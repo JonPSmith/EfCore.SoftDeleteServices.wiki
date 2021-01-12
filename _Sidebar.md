@@ -7,7 +7,6 @@
 * [[Registering the services]]
 * [[Multiple Query filters]]
 * [[Limitations]]
-* [[Deep tech parts]]
 
 #### Soft Delete type specific
 * [[Single Soft Delete]]
