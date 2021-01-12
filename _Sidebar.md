@@ -3,10 +3,11 @@
 
 #### Common Parts
 * [[General Overview]]
-* [[Registering with DI]]
-* [[Common Configurations]]
+* [[Registering the service]]
+* [[Multiple Query filters]]
 * [[Unit Testing]]
 * [[Limitations]]
+* [[Deep tech parts]]
 
 #### Single Soft Delete
 * [Your DbContext](#)
