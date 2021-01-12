@@ -2,7 +2,7 @@ The Single Soft Delete methods have seven methods, as shown below with there com
 
 - Success: 
   - The `status.IsValid` is `true`
-  - The `status.Result` holds a number saying how many entities were changed (0 means none) 
+  - The `status.Result` holds a number saying how many entities were changed - 1 for soft delete, could be more for hard delete (0 means none) 
   - The `status.Message` has a user-friendly success message, e.g. "Successfully soft deleted this entry".
 - Failure
   - The `status.IsValid` is `false`
