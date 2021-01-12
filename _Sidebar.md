@@ -1,5 +1,6 @@
 #### Articles
-* [Overview Article](#)
+* [Intro to Soft Delete services](!)
+* [Soft Delete Article](https://www.thereformedprogrammer.net/ef-core-in-depth-soft-deleting-data-with-global-query-filters/)
 
 #### Common Parts
 * [[General Overview]]
