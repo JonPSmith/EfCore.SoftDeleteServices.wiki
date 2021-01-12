@@ -3,7 +3,7 @@
 
 #### Common Parts
 * [[General Overview]]
-* [[Registering the service]]
+* [[Registering the services]]
 * [[Multiple Query filters]]
 * [[Unit Testing]]
 * [[Limitations]]
