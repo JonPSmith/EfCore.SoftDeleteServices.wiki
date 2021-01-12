@@ -4,7 +4,7 @@ The two types of soft delete, single soft delete and cascade soft delete, have t
    * Setup you entity classes.
    * Setup your Query filter.
 2. [Create the Soft Delete configuration](#2.-Create-the-Soft-Delete-configuration)
-3. [Registering the Soft Delete Services](#3.-Registering-the-Soft-Delete-Services)
+3. [Registering the Soft Delete Services](#3-Registering-the-Soft-Delete-Services)
 4. [Using the soft delete methods](#4.-Using-the-soft-delete-methods)
 
 ## 1. Your DbContext
