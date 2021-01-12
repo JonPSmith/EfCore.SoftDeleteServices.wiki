@@ -62,6 +62,8 @@ public class ConfigSoftDeleteShadowDel : SingleSoftDeleteConfiguration<IShadowSo
 }
 ```
 
+You can see a cascade version of this [here](https://github.com/JonPSmith/EfCore.SoftDeleteServices/blob/master/Test/ExampleConfigs/ConfigCascadeDeleteShadowDel.cs).
+
 ## Other configuration properties
 
 ### NotFoundIsNotAnError
