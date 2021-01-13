@@ -1,5 +1,5 @@
 #### Articles
-* [Intro to Soft Delete services](https://badurl.com)
+* [Intro to Soft Delete services](https://www.thereformedprogrammer.net/introducing-the-efcore-softdeleteservices-library-to-automate-soft-deletes/)
 * [Soft Delete Article](https://www.thereformedprogrammer.net/ef-core-in-depth-soft-deleting-data-with-global-query-filters/)
 
 #### Common Parts
