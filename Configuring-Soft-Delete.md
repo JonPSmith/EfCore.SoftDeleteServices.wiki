@@ -72,7 +72,7 @@ You can see a cascade version of this [here](https://github.com/JonPSmith/EfCore
 
 ### NotFoundIsNotAnError
 
-By default, if the ...ViaKeys doesn't find an entity with that key it returns an error in the `Status`. If you are using a Web API you should this property to `true`. This means you won't get an error and the returned value would by 0.
+By default, if the ...ViaKeys doesn't find an entity with that key it returns an error in the `Status`. If you are using a Web API you should this property to `true`. This means you won't get an error if the entity wasn't found, and returned value is 0 (a successful call will return a non-zero value).
 
 ### A series of properties to alter the retuned message.
 
