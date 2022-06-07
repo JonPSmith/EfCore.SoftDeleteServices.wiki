@@ -31,6 +31,8 @@ public class Book : ISingleSoftDelete
 
 ```
 
+_NOTE: If you want to use Cascade Soft Delete the property would be `public byte SoftDeleteLevel { get; set; }` - see [ICascadeSoftDelete](https://github.com/JonPSmith/EfCore.SoftDeleteServices/blob/master/DataLayer/Interfaces/ICascadeSoftDelete.cs)._
+
 Finally, you need to add a Query Filter in your DbContext. There are a number of ways to do this
 
 ### a. Manually (I don't recommended this)
