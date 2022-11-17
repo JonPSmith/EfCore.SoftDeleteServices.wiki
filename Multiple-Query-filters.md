@@ -2,8 +2,9 @@ One of the important features of the Soft Delete services is they can handle Que
 
 One of the reasons for building this library was to handle applications where you want soft delete and multi-tenancy filtering. And the solution only needs you to add one line to the Soft Delete configuration – see lines 9 and 10 in the code below
 
-```c#
 One of the reasons for building this library was to handle applications where you want soft delete and multi-tenancy filtering. And the solution only needs you to add one line to the Soft Delete configuration – see lines 9 and 10 in the code below
+
+```c#
 public class ConfigSoftDeleteWithUserId : 
     SingleSoftDeleteConfiguration<ISingleSoftDelete>
 {
