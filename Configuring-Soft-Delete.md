@@ -94,6 +94,6 @@ These are here because you might want to use different terms for your users. For
 
 You can gain a (small) performance on a `SetCascadeSoftDelete` call if you set the `ReadEveryTime` property to `true`. BUT you must ensure that your navigational collection properties in an entity class aren't set (i.e. they default to 'null'). Personally I leave collection properties as null because my code will fail if I forget to add a `Include` in my queries.
 
-So, if you leave the collection properties to `null` if not loaded, then the `SetCascadeSoftDelete` knows it has to load any navigational collection property if the property is `null`.
+So, if you leave the collection properties to `null` if not loaded, then the `SetCascadeSoftDelete` knows it has to load any navigational collection property if the property is `null`. Otherwise, if the navigational collection property isn't null, then it doesn't need to load the collection because you have already loaded it.
 
 _NOTE: It only works on SetCascadeSoftDelete as on the reset you can't include soft deleted entities._
