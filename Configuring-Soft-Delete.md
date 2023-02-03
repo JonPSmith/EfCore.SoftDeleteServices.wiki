@@ -70,7 +70,7 @@ You can see a cascade version of this [here](https://github.com/JonPSmith/EfCore
 
 ## 3. Other configuration properties
 
-### NotFoundIsNotAnError
+### `bool NotFoundIsNotAnError` property
 
 By default, if the ...ViaKeys doesn't find an entity with that key it returns an error in the `Status`. If you are using a Web API you should this property to `true`. This means you won't get an error if the entity wasn't found, and returned value is 0 (a successful call will return a non-zero value).
 
@@ -88,3 +88,12 @@ public string TextResetSoftDelete { get; set; } = "reset the soft delete";
 
 These are here because you might want to use different terms for your users. For example one of my clients used the term "delete" for a soft delete and "destroy" for a hard delete. That makes sense if you want your users to think they have deleted something, but actually you as an admin person can get it back.
 
+### `bool ReadEveryTime` property
+
+**NOTE: Advance feature, which is turned off by default. Only set the `ReadEveryTime` property to `true` if you understand what you need to do about collections.**
+
+You can gain a (small) performance on a `SetCascadeSoftDelete` call if you set the `ReadEveryTime` property to `true`. BUT you must ensure that your navigational collection properties in an entity class aren't set (i.e. they default to 'null'). Personally I leave collection properties as null because my code will fail if I forget to add a `Include` in my queries.
+
+So, if you leave the collection properties to `null` if not loaded, then the `SetCascadeSoftDelete` knows it has to load any navigational collection property if the property is `null`.
+
+_NOTE: It only works on SetCascadeSoftDelete as on the reset you can't include soft deleted entities._
