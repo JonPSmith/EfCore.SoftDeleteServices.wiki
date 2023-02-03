@@ -9,7 +9,7 @@ The two types of soft delete, single soft delete and cascade soft delete, have t
 
 ## 1. Your DbContext
 
-The Soft Delete services relies on an interface to define what to access and define want configuration it should use. Here is an example for a single soft delete.
+The Soft Delete services relies on an interface(s) that you create that define want configuration it should use. Here is an example for a single soft delete.
 
 ```c#
 public interface ISingleSoftDelete
